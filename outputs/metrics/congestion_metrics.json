@@ -1,0 +1,388 @@
+{
+  "seuils_quantiles": {
+    "P50": 3397.0,
+    "P75": 4943.0,
+    "P90": 5830.0
+  },
+  "kmeans": {
+    "silhouette_par_k": {
+      "2": 0.8052,
+      "3": 0.7916,
+      "4": 0.7826,
+      "5": 0.7479,
+      "6": 0.7345
+    },
+    "centres_k4": [
+      725.5518466673844,
+      2789.5881733175297,
+      4557.211404410924,
+      5908.17324102399
+    ],
+    "frontieres_k4": [
+      1757.570009992457,
+      3673.399788864227,
+      5232.6923227174575
+    ],
+    "concordance_avec_quantiles": 0.48
+  },
+  "repartition_train_quantiles": {
+    "Fluide": 15886,
+    "Modéré": 7962,
+    "Dense": 4775,
+    "Congestionné": 3219
+  },
+  "repartition_train_kmeans": {
+    "Fluide": 9287,
+    "Modéré": 7593,
+    "Dense": 8751,
+    "Congestionné": 6211
+  },
+  "classifieur_rf": {
+    "accuracy": 0.9052,
+    "f1": 0.9052,
+    "weightedRecall": 0.9052,
+    "recall_par_niveau": {
+      "Fluide": 0.971,
+      "Modéré": 0.8641,
+      "Dense": 0.7767,
+      "Congestionné": 0.8956
+    },
+    "precision_par_niveau": {
+      "Fluide": 0.9743,
+      "Modéré": 0.8778,
+      "Dense": 0.7877,
+      "Congestionné": 0.8309
+    },
+    "erreurs_plus_d_un_niveau_pct": 0.06,
+    "matrice_confusion": [
+      [
+        4050,
+        120,
+        1,
+        0
+      ],
+      [
+        107,
+        1926,
+        195,
+        1
+      ],
+      [
+        0,
+        145,
+        1054,
+        158
+      ],
+      [
+        0,
+        3,
+        88,
+        781
+      ]
+    ]
+  },
+  "via_regression": {
+    "pred_A": {
+      "accuracy": 0.8583,
+      "f1": 0.8569,
+      "weightedRecall": 0.8583,
+      "recall_par_niveau": {
+        "Fluide": 0.966,
+        "Modéré": 0.8309,
+        "Dense": 0.6536,
+        "Congestionné": 0.7317
+      },
+      "precision_par_niveau": {
+        "Fluide": 0.95,
+        "Modéré": 0.7854,
+        "Dense": 0.6946,
+        "Congestionné": 0.8473
+      },
+      "erreurs_plus_d_un_niveau_pct": 0.44,
+      "matrice_confusion": [
+        [
+          4029,
+          130,
+          9,
+          3
+        ],
+        [
+          208,
+          1852,
+          158,
+          11
+        ],
+        [
+          4,
+          365,
+          887,
+          101
+        ],
+        [
+          0,
+          11,
+          223,
+          638
+        ]
+      ]
+    },
+    "pred_B": {
+      "accuracy": 0.9053,
+      "f1": 0.905,
+      "weightedRecall": 0.9053,
+      "recall_par_niveau": {
+        "Fluide": 0.9813,
+        "Modéré": 0.8627,
+        "Dense": 0.7892,
+        "Congestionné": 0.8314
+      },
+      "precision_par_niveau": {
+        "Fluide": 0.9669,
+        "Modéré": 0.8769,
+        "Dense": 0.7755,
+        "Congestionné": 0.882
+      },
+      "erreurs_plus_d_un_niveau_pct": 0.06,
+      "matrice_confusion": [
+        [
+          4093,
+          77,
+          1,
+          0
+        ],
+        [
+          140,
+          1923,
+          165,
+          1
+        ],
+        [
+          0,
+          190,
+          1071,
+          96
+        ],
+        [
+          0,
+          3,
+          144,
+          725
+        ]
+      ]
+    },
+    "pred_profil": {
+      "accuracy": 0.8496,
+      "f1": 0.8487,
+      "weightedRecall": 0.8496,
+      "recall_par_niveau": {
+        "Fluide": 0.9621,
+        "Modéré": 0.8205,
+        "Dense": 0.692,
+        "Congestionné": 0.6307
+      },
+      "precision_par_niveau": {
+        "Fluide": 0.9491,
+        "Modéré": 0.7887,
+        "Dense": 0.6521,
+        "Congestionné": 0.8567
+      },
+      "erreurs_plus_d_un_niveau_pct": 0.67,
+      "matrice_confusion": [
+        [
+          4013,
+          136,
+          17,
+          5
+        ],
+        [
+          208,
+          1829,
+          174,
+          18
+        ],
+        [
+          6,
+          343,
+          939,
+          69
+        ],
+        [
+          1,
+          11,
+          310,
+          550
+        ]
+      ]
+    }
+  },
+  "anomalies": {
+    "seuil_z": 2.5,
+    "comptes": {
+      "Chute anormale (incident / congestion sévère)": 153,
+      "Pic anormal": 53
+    },
+    "meteo_des_chutes": [
+      {
+        "weather_main": "Snow",
+        "count": 101
+      },
+      {
+        "weather_main": "Clear",
+        "count": 28
+      },
+      {
+        "weather_main": "Clouds",
+        "count": 18
+      },
+      {
+        "weather_main": "Haze",
+        "count": 2
+      },
+      {
+        "weather_main": "Thunderstorm",
+        "count": 2
+      },
+      {
+        "weather_main": "Rain",
+        "count": 1
+      }
+    ],
+    "top_evenements": [
+      {
+        "ts": "2018-01-22 16:00:00",
+        "traffic_volume": "1488",
+        "habituel": "6146.0",
+        "z": "-8.61",
+        "weather_main": "Snow",
+        "holiday_name": "",
+        "anomalie": "Chute anormale (incident / congestion sévère)"
+      },
+      {
+        "ts": "2018-01-22 17:00:00",
+        "traffic_volume": "1379",
+        "habituel": "5786.0",
+        "z": "-8.6",
+        "weather_main": "Snow",
+        "holiday_name": "",
+        "anomalie": "Chute anormale (incident / congestion sévère)"
+      },
+      {
+        "ts": "2018-01-22 15:00:00",
+        "traffic_volume": "2132",
+        "habituel": "5464.0",
+        "z": "-8.46",
+        "weather_main": "Snow",
+        "holiday_name": "",
+        "anomalie": "Chute anormale (incident / congestion sévère)"
+      },
+      {
+        "ts": "2018-01-22 18:00:00",
+        "traffic_volume": "1086",
+        "habituel": "4205.0",
+        "z": "-8.03",
+        "weather_main": "Snow",
+        "holiday_name": "",
+        "anomalie": "Chute anormale (incident / congestion sévère)"
+      },
+      {
+        "ts": "2018-05-21 13:00:00",
+        "traffic_volume": "2040",
+        "habituel": "4683.0",
+        "z": "-7.58",
+        "weather_main": "Clouds",
+        "holiday_name": "",
+        "anomalie": "Chute anormale (incident / congestion sévère)"
+      },
+      {
+        "ts": "2018-03-05 17:00:00",
+        "traffic_volume": "1953",
+        "habituel": "5786.0",
+        "z": "-7.48",
+        "weather_main": "Snow",
+        "holiday_name": "",
+        "anomalie": "Chute anormale (incident / congestion sévère)"
+      },
+      {
+        "ts": "2018-03-05 18:00:00",
+        "traffic_volume": "1389",
+        "habituel": "4205.0",
+        "z": "-7.25",
+        "weather_main": "Snow",
+        "holiday_name": "",
+        "anomalie": "Chute anormale (incident / congestion sévère)"
+      },
+      {
+        "ts": "2018-01-17 15:00:00",
+        "traffic_volume": "3271",
+        "habituel": "5694.0",
+        "z": "-6.81",
+        "weather_main": "Clear",
+        "holiday_name": "",
+        "anomalie": "Chute anormale (incident / congestion sévère)"
+      },
+      {
+        "ts": "2018-03-05 19:00:00",
+        "traffic_volume": "1117",
+        "habituel": "3047.0",
+        "z": "-6.58",
+        "weather_main": "Snow",
+        "holiday_name": "",
+        "anomalie": "Chute anormale (incident / congestion sévère)"
+      },
+      {
+        "ts": "2018-03-05 20:00:00",
+        "traffic_volume": "844",
+        "habituel": "2590.0",
+        "z": "-6.46",
+        "weather_main": "Snow",
+        "holiday_name": "",
+        "anomalie": "Chute anormale (incident / congestion sévère)"
+      },
+      {
+        "ts": "2018-01-22 20:00:00",
+        "traffic_volume": "889",
+        "habituel": "2590.0",
+        "z": "-6.3",
+        "weather_main": "Snow",
+        "holiday_name": "",
+        "anomalie": "Chute anormale (incident / congestion sévère)"
+      },
+      {
+        "ts": "2018-01-22 14:00:00",
+        "traffic_volume": "2846",
+        "habituel": "5000.0",
+        "z": "-6.16",
+        "weather_main": "Snow",
+        "holiday_name": "",
+        "anomalie": "Chute anormale (incident / congestion sévère)"
+      },
+      {
+        "ts": "2018-01-22 19:00:00",
+        "traffic_volume": "1291",
+        "habituel": "3047.0",
+        "z": "-5.99",
+        "weather_main": "Snow",
+        "holiday_name": "",
+        "anomalie": "Chute anormale (incident / congestion sévère)"
+      },
+      {
+        "ts": "2017-12-05 07:00:00",
+        "traffic_volume": "2334",
+        "habituel": "6245.0",
+        "z": "-5.65",
+        "weather_main": "Clear",
+        "holiday_name": "",
+        "anomalie": "Chute anormale (incident / congestion sévère)"
+      },
+      {
+        "ts": "2017-12-05 09:00:00",
+        "traffic_volume": "2578",
+        "habituel": "5048.0",
+        "z": "-5.56",
+        "weather_main": "Snow",
+        "holiday_name": "",
+        "anomalie": "Chute anormale (incident / congestion sévère)"
+      }
+    ]
+  }
+}

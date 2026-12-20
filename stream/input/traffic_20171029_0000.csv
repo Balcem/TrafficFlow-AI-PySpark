@@ -1,0 +1,31 @@
+holiday,temp,rain_1h,snow_1h,clouds_all,weather_main,weather_description,date_time,traffic_volume
+,271.94,0.0,0.0,1,Clear,sky is clear,2017-10-29 00:00:00,1622
+,271.75,0.0,0.0,1,Clear,sky is clear,2017-10-29 01:00:00,696
+,272.23,0.0,0.0,1,Clear,sky is clear,2017-10-29 02:00:00,446
+,272.23,0.0,0.0,1,Clear,sky is clear,2017-10-29 03:00:00,434
+,272.22,0.0,0.0,75,Clouds,broken clouds,2017-10-29 04:00:00,354
+,272.08,0.0,0.0,75,Clouds,broken clouds,2017-10-29 05:00:00,478
+,272.29,0.0,0.0,90,Clouds,overcast clouds,2017-10-29 06:00:00,802
+,272.81,0.0,0.0,90,Clouds,overcast clouds,2017-10-29 07:00:00,1060
+,273.08,0.0,0.0,90,Clouds,overcast clouds,2017-10-29 08:00:00,1840
+,273.69,0.0,0.0,90,Clouds,overcast clouds,2017-10-29 09:00:00,2468
+,274.22,0.0,0.0,90,Clouds,overcast clouds,2017-10-29 10:00:00,3120
+,274.86,0.0,0.0,90,Clouds,overcast clouds,2017-10-29 11:00:00,3533
+,275.72,0.0,0.0,90,Clouds,overcast clouds,2017-10-29 12:00:00,4073
+,277.08,0.0,0.0,90,Clouds,overcast clouds,2017-10-29 13:00:00,4264
+,277.57,0.0,0.0,90,Rain,light rain,2017-10-29 14:00:00,4373
+,278.43,0.0,0.0,90,Drizzle,light intensity drizzle,2017-10-29 15:00:00,4514
+,278.95,0.0,0.0,90,Rain,light rain,2017-10-29 16:00:00,4499
+,278.95,0.0,0.0,90,Drizzle,light intensity drizzle,2017-10-29 16:00:00,4499
+,278.95,0.0,0.0,40,Drizzle,light intensity drizzle,2017-10-29 17:00:00,4492
+,278.95,0.0,0.0,40,Rain,light rain,2017-10-29 17:00:00,4492
+,278.75,0.0,0.0,90,Rain,light rain,2017-10-29 18:00:00,3973
+,278.42,0.0,0.0,90,Clouds,overcast clouds,2017-10-29 19:00:00,3409
+,277.93,0.0,0.0,5,Rain,light rain,2017-10-29 20:00:00,2653
+,276.75,0.0,0.0,90,Drizzle,light intensity drizzle,2017-10-29 21:00:00,2077
+,276.75,0.0,0.0,90,Rain,moderate rain,2017-10-29 21:00:00,2077
+,277.01,0.0,0.0,75,Drizzle,light intensity drizzle,2017-10-29 22:00:00,1661
+,277.01,0.0,0.0,75,Rain,light rain,2017-10-29 22:00:00,1661
+,277.68,0.0,0.0,90,Mist,mist,2017-10-29 23:00:00,2100
+,277.68,0.0,0.0,90,Drizzle,drizzle,2017-10-29 23:00:00,2100
+,277.68,0.0,0.0,90,Rain,moderate rain,2017-10-29 23:00:00,2100

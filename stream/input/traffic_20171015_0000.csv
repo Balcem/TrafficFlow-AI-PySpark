@@ -1,0 +1,34 @@
+holiday,temp,rain_1h,snow_1h,clouds_all,weather_main,weather_description,date_time,traffic_volume
+,281.15,0.0,0.0,90,Rain,moderate rain,2017-10-15 00:00:00,1531
+,281.15,0.0,0.0,90,Mist,mist,2017-10-15 00:00:00,1531
+,281.15,0.0,0.0,90,Drizzle,drizzle,2017-10-15 00:00:00,1531
+,281.0,0.0,0.0,90,Rain,heavy intensity rain,2017-10-15 01:00:00,904
+,281.0,0.0,0.0,90,Mist,mist,2017-10-15 01:00:00,904
+,281.0,0.0,0.0,90,Drizzle,heavy intensity drizzle,2017-10-15 01:00:00,904
+,280.29,0.0,0.0,90,Rain,light rain,2017-10-15 02:00:00,737
+,280.29,0.0,0.0,90,Drizzle,drizzle,2017-10-15 02:00:00,737
+,279.61,0.0,0.0,90,Drizzle,drizzle,2017-10-15 03:00:00,457
+,279.61,0.0,0.0,90,Rain,light rain,2017-10-15 03:00:00,457
+,279.15,0.0,0.0,90,Rain,light rain,2017-10-15 04:00:00,407
+,279.15,0.0,0.0,90,Mist,mist,2017-10-15 04:00:00,407
+,279.15,0.0,0.0,90,Drizzle,light intensity drizzle,2017-10-15 04:00:00,407
+,278.61,0.0,0.0,75,Rain,light rain,2017-10-15 05:00:00,668
+,278.61,0.0,0.0,75,Drizzle,light intensity drizzle,2017-10-15 05:00:00,668
+,278.69,0.0,0.0,40,Clouds,scattered clouds,2017-10-15 06:00:00,1201
+,278.55,0.0,0.0,40,Clouds,scattered clouds,2017-10-15 07:00:00,1456
+,278.36,0.0,0.0,75,Clouds,broken clouds,2017-10-15 08:00:00,2323
+,279.22,0.0,0.0,20,Clouds,few clouds,2017-10-15 09:00:00,4028
+,279.75,0.0,0.0,75,Clouds,broken clouds,2017-10-15 10:00:00,5022
+,280.75,0.0,0.0,75,Clouds,broken clouds,2017-10-15 11:00:00,4451
+,281.75,0.0,0.0,40,Clouds,scattered clouds,2017-10-15 12:00:00,4308
+,283.0,0.0,0.0,40,Clouds,scattered clouds,2017-10-15 13:00:00,4285
+,283.55,0.0,0.0,40,Clouds,scattered clouds,2017-10-15 14:00:00,4496
+,284.21,0.0,0.0,75,Clouds,broken clouds,2017-10-15 15:00:00,4577
+,284.22,0.0,0.0,75,Clouds,broken clouds,2017-10-15 16:00:00,4753
+,284.15,0.0,0.0,75,Rain,light rain,2017-10-15 17:00:00,4910
+,283.46,0.0,0.0,75,Rain,light rain,2017-10-15 18:00:00,4236
+,282.44,0.0,0.0,90,Drizzle,light intensity drizzle,2017-10-15 19:00:00,3412
+,281.87,0.0,0.0,90,Clouds,overcast clouds,2017-10-15 20:00:00,2836
+,281.15,0.0,0.0,90,Clouds,overcast clouds,2017-10-15 21:00:00,2211
+,280.22,0.0,0.0,75,Clouds,broken clouds,2017-10-15 22:00:00,1513
+,280.22,0.0,0.0,90,Clouds,overcast clouds,2017-10-15 23:00:00,998

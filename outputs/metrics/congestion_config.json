@@ -1,0 +1,14 @@
+{
+  "thresholds": [
+    3397.0,
+    4943.0,
+    5830.0
+  ],
+  "level_names": [
+    "Fluide",
+    "Modéré",
+    "Dense",
+    "Congestionné"
+  ],
+  "z_threshold": 2.5
+}

@@ -1,0 +1,37 @@
+holiday,temp,rain_1h,snow_1h,clouds_all,weather_main,weather_description,date_time,traffic_volume
+,291.94,0.0,0.0,1,Drizzle,light intensity drizzle,2017-10-21 00:00:00,1546
+,291.37,0.0,0.0,40,Rain,light rain,2017-10-21 01:00:00,804
+,291.37,0.0,0.0,40,Drizzle,light intensity drizzle,2017-10-21 01:00:00,804
+,291.02,0.0,0.0,1,Rain,light rain,2017-10-21 02:00:00,575
+,290.84,0.0,0.0,1,Clear,sky is clear,2017-10-21 03:00:00,453
+,290.58,0.0,0.0,1,Clear,sky is clear,2017-10-21 04:00:00,436
+,290.22,0.0,0.0,1,Rain,light rain,2017-10-21 05:00:00,788
+,290.22,0.0,0.0,75,Clouds,broken clouds,2017-10-21 06:00:00,1248
+,290.28,0.0,0.0,90,Thunderstorm,proximity thunderstorm,2017-10-21 07:00:00,1759
+,290.28,0.0,0.0,90,Rain,proximity shower rain,2017-10-21 07:00:00,1759
+,289.16,0.0,0.0,90,Rain,moderate rain,2017-10-21 08:00:00,2651
+,289.16,0.0,0.0,90,Mist,mist,2017-10-21 08:00:00,2651
+,289.16,0.0,0.0,90,Thunderstorm,proximity thunderstorm,2017-10-21 08:00:00,2651
+,288.42,0.0,0.0,90,Rain,heavy intensity rain,2017-10-21 09:00:00,3381
+,288.42,0.0,0.0,90,Mist,mist,2017-10-21 09:00:00,3381
+,288.42,0.0,0.0,90,Thunderstorm,proximity thunderstorm with rain,2017-10-21 09:00:00,3381
+,288.86,0.0,0.0,90,Rain,heavy intensity rain,2017-10-21 10:00:00,3843
+,288.86,0.0,0.0,90,Mist,mist,2017-10-21 10:00:00,3843
+,288.86,0.0,0.0,90,Thunderstorm,proximity thunderstorm,2017-10-21 10:00:00,3843
+,288.79,0.0,0.0,75,Thunderstorm,proximity thunderstorm,2017-10-21 11:00:00,4534
+,288.79,0.0,0.0,75,Rain,proximity shower rain,2017-10-21 11:00:00,4534
+,288.79,0.0,0.0,75,Mist,mist,2017-10-21 11:00:00,4534
+,289.75,0.0,0.0,90,Rain,proximity shower rain,2017-10-21 12:00:00,4890
+,290.15,0.0,0.0,90,Clouds,overcast clouds,2017-10-21 13:00:00,4680
+,291.35,0.0,0.0,90,Clouds,overcast clouds,2017-10-21 14:00:00,4453
+,291.79,0.0,0.0,90,Clouds,overcast clouds,2017-10-21 15:00:00,4414
+,292.15,0.0,0.0,90,Clouds,overcast clouds,2017-10-21 16:00:00,4438
+,292.86,0.0,0.0,90,Clouds,overcast clouds,2017-10-21 17:00:00,4584
+,293.0,0.0,0.0,90,Clouds,overcast clouds,2017-10-21 18:00:00,4247
+,291.42,0.0,0.0,90,Rain,heavy intensity rain,2017-10-21 19:00:00,3340
+,289.42,0.0,0.0,90,Drizzle,drizzle,2017-10-21 20:00:00,3000
+,289.42,0.0,0.0,90,Rain,light rain,2017-10-21 20:00:00,3000
+,286.69,0.0,0.0,90,Rain,moderate rain,2017-10-21 21:00:00,3030
+,286.69,0.0,0.0,90,Drizzle,light intensity drizzle,2017-10-21 21:00:00,3030
+,286.29,0.0,0.0,75,Rain,light rain,2017-10-21 22:00:00,2796
+,285.82,0.0,0.0,75,Clouds,broken clouds,2017-10-21 23:00:00,2029

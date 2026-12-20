@@ -1,0 +1,25 @@
+holiday,temp,rain_1h,snow_1h,clouds_all,weather_main,weather_description,date_time,traffic_volume
+,280.86,0.0,0.0,90,Clouds,overcast clouds,2017-10-24 00:00:00,545
+,279.95,0.0,0.0,90,Clouds,overcast clouds,2017-10-24 01:00:00,328
+,279.44,0.0,0.0,90,Clouds,overcast clouds,2017-10-24 02:00:00,237
+,279.15,0.0,0.0,75,Clouds,broken clouds,2017-10-24 03:00:00,347
+,279.15,0.0,0.0,90,Clouds,overcast clouds,2017-10-24 04:00:00,851
+,279.08,0.0,0.0,90,Clouds,overcast clouds,2017-10-24 05:00:00,3004
+,279.22,0.0,0.0,90,Drizzle,light intensity drizzle,2017-10-24 06:00:00,6039
+,278.82,0.0,0.0,90,Clouds,overcast clouds,2017-10-24 07:00:00,6442
+,278.22,0.0,0.0,75,Rain,light rain,2017-10-24 08:00:00,5929
+,277.75,0.0,0.0,75,Clouds,broken clouds,2017-10-24 09:00:00,5526
+,277.72,0.0,0.0,40,Clouds,scattered clouds,2017-10-24 10:00:00,4518
+,278.5,0.0,0.0,40,Clouds,scattered clouds,2017-10-24 11:00:00,4765
+,279.68,0.0,0.0,5,Clear,sky is clear,2017-10-24 12:00:00,4981
+,281.0,0.0,0.0,1,Clear,sky is clear,2017-10-24 13:00:00,4880
+,282.36,0.0,0.0,1,Clear,sky is clear,2017-10-24 14:00:00,5429
+,283.5,0.0,0.0,5,Clear,sky is clear,2017-10-24 15:00:00,5848
+,283.93,0.0,0.0,1,Clear,sky is clear,2017-10-24 16:00:00,6879
+,283.42,0.0,0.0,5,Clear,sky is clear,2017-10-24 17:00:00,6231
+,282.35,0.0,0.0,40,Clouds,scattered clouds,2017-10-24 18:00:00,4792
+,281.08,0.0,0.0,75,Clouds,broken clouds,2017-10-24 19:00:00,3496
+,280.29,0.0,0.0,40,Clouds,scattered clouds,2017-10-24 20:00:00,3028
+,279.79,0.0,0.0,40,Clouds,scattered clouds,2017-10-24 21:00:00,3540
+,279.08,0.0,0.0,1,Clear,sky is clear,2017-10-24 22:00:00,3068
+,279.15,0.0,0.0,1,Clear,sky is clear,2017-10-24 23:00:00,1129

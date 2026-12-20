@@ -1,0 +1,5 @@
+v1
+{"path":"file:///C:/Users/Admin/Documents/projet_trafic/stream/output/fenetres/part-00000-66f1601f-517d-4544-b785-ca9c7c23df76-c000.snappy.parquet","size":1720,"isDir":false,"modificationTime":1797410778954,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///C:/Users/Admin/Documents/projet_trafic/stream/output/fenetres/part-00001-5f6aab92-4b54-4310-8f80-517bf9e9a3c5-c000.snappy.parquet","size":1708,"isDir":false,"modificationTime":1797410778978,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///C:/Users/Admin/Documents/projet_trafic/stream/output/fenetres/part-00002-6fe828b6-6daa-4587-822f-fb0239d9e853-c000.snappy.parquet","size":1769,"isDir":false,"modificationTime":1797410778923,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///C:/Users/Admin/Documents/projet_trafic/stream/output/fenetres/part-00003-ec5b636d-2a14-4cec-b5aa-7b08b5bb11fe-c000.snappy.parquet","size":1732,"isDir":false,"modificationTime":1797410778991,"blockReplication":1,"blockSize":33554432,"action":"add"}

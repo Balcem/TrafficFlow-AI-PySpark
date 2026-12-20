@@ -1,0 +1,47 @@
+holiday,temp,rain_1h,snow_1h,clouds_all,weather_main,weather_description,date_time,traffic_volume
+,289.57,0.0,0.0,75,Thunderstorm,proximity thunderstorm,2017-10-02 00:00:00,581
+,289.37,0.0,0.0,40,Thunderstorm,proximity thunderstorm,2017-10-02 01:00:00,326
+,289.37,0.0,0.0,40,Rain,light rain,2017-10-02 01:00:00,326
+,287.72,0.0,0.0,90,Thunderstorm,proximity thunderstorm,2017-10-02 02:00:00,241
+,287.72,0.0,0.0,90,Rain,light rain,2017-10-02 02:00:00,241
+,286.08,0.0,0.0,90,Rain,moderate rain,2017-10-02 03:00:00,334
+,286.08,0.0,0.0,90,Thunderstorm,proximity thunderstorm,2017-10-02 03:00:00,334
+,285.72,0.0,0.0,90,Rain,heavy intensity rain,2017-10-02 04:00:00,803
+,285.72,0.0,0.0,90,Thunderstorm,proximity thunderstorm with rain,2017-10-02 04:00:00,803
+,285.84,0.0,0.0,90,Rain,moderate rain,2017-10-02 05:00:00,2894
+,285.93,0.0,0.0,40,Rain,light rain,2017-10-02 06:00:00,5683
+,285.99,0.0,0.0,90,Clouds,overcast clouds,2017-10-02 07:00:00,6577
+,286.21,0.0,0.0,75,Clouds,broken clouds,2017-10-02 08:00:00,6054
+,286.75,0.0,0.0,75,Clouds,broken clouds,2017-10-02 09:00:00,5018
+,287.86,0.0,0.0,90,Clouds,overcast clouds,2017-10-02 10:00:00,4342
+,289.93,0.0,0.0,90,Clouds,overcast clouds,2017-10-02 11:00:00,4519
+,290.57,0.0,0.0,90,Rain,light rain,2017-10-02 12:00:00,4683
+,291.48,0.0,0.0,90,Mist,mist,2017-10-02 13:00:00,4670
+,292.93,0.0,0.0,90,Clouds,overcast clouds,2017-10-02 14:00:00,4994
+,292.82,0.0,0.0,75,Rain,moderate rain,2017-10-02 15:00:00,5737
+,292.82,0.0,0.0,75,Mist,mist,2017-10-02 15:00:00,5737
+,292.51,0.0,0.0,90,Thunderstorm,proximity thunderstorm with drizzle,2017-10-02 16:00:00,6667
+,292.51,0.0,0.0,90,Fog,fog,2017-10-02 16:00:00,6667
+,292.51,0.0,0.0,90,Rain,moderate rain,2017-10-02 16:00:00,6667
+,291.88,0.0,0.0,90,Rain,light rain,2017-10-02 17:00:00,5599
+,291.88,0.0,0.0,90,Mist,mist,2017-10-02 17:00:00,5599
+,291.88,0.0,0.0,90,Thunderstorm,proximity thunderstorm,2017-10-02 17:00:00,5599
+,291.41,0.0,0.0,90,Thunderstorm,proximity thunderstorm,2017-10-02 18:00:00,3897
+,291.41,0.0,0.0,90,Mist,mist,2017-10-02 18:00:00,3897
+,291.41,0.0,0.0,90,Rain,light rain,2017-10-02 18:00:00,3897
+,291.41,0.0,0.0,90,Drizzle,light intensity drizzle,2017-10-02 18:00:00,3897
+,290.92,0.0,0.0,90,Rain,heavy intensity rain,2017-10-02 19:00:00,2631
+,290.92,0.0,0.0,90,Mist,mist,2017-10-02 19:00:00,2631
+,290.92,0.0,0.0,90,Thunderstorm,proximity thunderstorm,2017-10-02 19:00:00,2631
+,291.07,0.0,0.0,90,Thunderstorm,thunderstorm with light drizzle,2017-10-02 20:00:00,2208
+,291.07,0.0,0.0,90,Mist,mist,2017-10-02 20:00:00,2208
+,291.07,0.0,0.0,90,Rain,heavy intensity rain,2017-10-02 20:00:00,2208
+,291.0,0.0,0.0,90,Mist,mist,2017-10-02 21:00:00,1958
+,291.0,0.0,0.0,90,Thunderstorm,thunderstorm with heavy rain,2017-10-02 21:00:00,1958
+,291.0,0.0,0.0,90,Rain,heavy intensity rain,2017-10-02 21:00:00,1958
+,290.53,0.0,0.0,90,Mist,mist,2017-10-02 22:00:00,1356
+,290.53,0.0,0.0,90,Rain,moderate rain,2017-10-02 22:00:00,1356
+,290.53,0.0,0.0,90,Thunderstorm,proximity thunderstorm,2017-10-02 22:00:00,1356
+,290.79,0.0,0.0,90,Mist,mist,2017-10-02 23:00:00,867
+,290.79,0.0,0.0,90,Rain,light rain,2017-10-02 23:00:00,867
+,290.79,0.0,0.0,90,Thunderstorm,proximity thunderstorm,2017-10-02 23:00:00,867

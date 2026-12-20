@@ -1,0 +1,25 @@
+holiday,temp,rain_1h,snow_1h,clouds_all,weather_main,weather_description,date_time,traffic_volume
+Columbus Day,284.62,0.0,0.0,1,Clear,sky is clear,2017-10-09 00:00:00,549
+,284.01,0.0,0.0,1,Clear,sky is clear,2017-10-09 01:00:00,304
+,282.72,0.0,0.0,1,Clear,sky is clear,2017-10-09 02:00:00,247
+,282.16,0.0,0.0,1,Clear,sky is clear,2017-10-09 03:00:00,337
+,281.62,0.0,0.0,1,Clear,sky is clear,2017-10-09 04:00:00,854
+,280.86,0.0,0.0,1,Clear,sky is clear,2017-10-09 05:00:00,2818
+,280.51,0.0,0.0,1,Clear,sky is clear,2017-10-09 06:00:00,5628
+,280.44,0.0,0.0,20,Clouds,few clouds,2017-10-09 07:00:00,6517
+,280.29,0.0,0.0,40,Clouds,scattered clouds,2017-10-09 08:00:00,5769
+,281.93,0.0,0.0,1,Clear,sky is clear,2017-10-09 09:00:00,5004
+,284.0,0.0,0.0,40,Clouds,scattered clouds,2017-10-09 10:00:00,4298
+,285.29,0.0,0.0,90,Clouds,overcast clouds,2017-10-09 11:00:00,4377
+,285.75,0.0,0.0,75,Clouds,broken clouds,2017-10-09 12:00:00,4735
+,285.79,0.0,0.0,75,Clouds,broken clouds,2017-10-09 13:00:00,4766
+,284.95,0.0,0.0,75,Clouds,broken clouds,2017-10-09 14:00:00,5112
+,284.95,0.0,0.0,75,Clouds,broken clouds,2017-10-09 15:00:00,5740
+,283.87,0.0,0.0,90,Rain,light rain,2017-10-09 16:00:00,6630
+,282.51,0.0,0.0,75,Rain,light rain,2017-10-09 17:00:00,5869
+,282.08,0.0,0.0,90,Rain,light rain,2017-10-09 18:00:00,4282
+,281.65,0.0,0.0,90,Rain,light rain,2017-10-09 19:00:00,3108
+,280.62,0.0,0.0,90,Rain,light rain,2017-10-09 20:00:00,2400
+,280.15,0.0,0.0,40,Clouds,scattered clouds,2017-10-09 21:00:00,2149
+,279.08,0.0,0.0,20,Clouds,few clouds,2017-10-09 22:00:00,1433
+,278.22,0.0,0.0,1,Clear,sky is clear,2017-10-09 23:00:00,993

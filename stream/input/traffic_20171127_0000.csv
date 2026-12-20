@@ -1,0 +1,25 @@
+holiday,temp,rain_1h,snow_1h,clouds_all,weather_main,weather_description,date_time,traffic_volume
+,273.22,0.0,0.0,1,Clear,sky is clear,2017-11-27 00:00:00,539
+,272.58,0.0,0.0,1,Clear,sky is clear,2017-11-27 01:00:00,317
+,271.79,0.0,0.0,1,Clear,sky is clear,2017-11-27 02:00:00,213
+,272.01,0.0,0.0,1,Clear,sky is clear,2017-11-27 03:00:00,328
+,272.95,0.0,0.0,1,Clear,sky is clear,2017-11-27 04:00:00,810
+,273.43,0.0,0.0,1,Clear,sky is clear,2017-11-27 05:00:00,2875
+,274.22,0.0,0.0,1,Mist,mist,2017-11-27 06:00:00,5636
+,275.36,0.0,0.0,40,Clouds,scattered clouds,2017-11-27 07:00:00,6656
+,275.61,0.0,0.0,75,Clouds,broken clouds,2017-11-27 08:00:00,5907
+,276.48,0.0,0.0,1,Clear,sky is clear,2017-11-27 09:00:00,5063
+,278.81,0.0,0.0,75,Clouds,broken clouds,2017-11-27 10:00:00,4365
+,281.48,0.0,0.0,75,Clouds,broken clouds,2017-11-27 11:00:00,4513
+,284.14,0.0,0.0,75,Clouds,broken clouds,2017-11-27 12:00:00,4933
+,286.01,0.0,0.0,75,Clouds,broken clouds,2017-11-27 13:00:00,4659
+,287.61,0.0,0.0,75,Clouds,broken clouds,2017-11-27 14:00:00,4997
+,288.38,0.0,0.0,75,Clouds,broken clouds,2017-11-27 15:00:00,5748
+,287.86,0.0,0.0,75,Clouds,broken clouds,2017-11-27 16:00:00,6674
+,286.94,0.0,0.0,1,Clear,sky is clear,2017-11-27 17:00:00,5937
+,285.88,0.0,0.0,75,Clouds,broken clouds,2017-11-27 18:00:00,4171
+,285.42,0.0,0.0,1,Clear,sky is clear,2017-11-27 19:00:00,2984
+,284.95,0.0,0.0,40,Clouds,scattered clouds,2017-11-27 20:00:00,2399
+,285.15,0.0,0.0,1,Clear,sky is clear,2017-11-27 21:00:00,2051
+,284.86,0.0,0.0,1,Clear,sky is clear,2017-11-27 22:00:00,1431
+,285.28,0.0,0.0,1,Clear,sky is clear,2017-11-27 23:00:00,955

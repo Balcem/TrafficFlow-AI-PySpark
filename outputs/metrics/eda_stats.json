@@ -1,0 +1,537 @@
+{
+  "n_lignes_brutes": 48204,
+  "n_horodatages_distincts": 40575,
+  "n_doublons_horodatage": 7629,
+  "periode": [
+    "2012-10-02 10:00:00",
+    "2018-10-01 00:00:00"
+  ],
+  "valeurs_nulles": {
+    "holiday": 0,
+    "temp": 0,
+    "rain_1h": 0,
+    "snow_1h": 0,
+    "clouds_all": 0,
+    "weather_main": 0,
+    "weather_description": 0,
+    "date_time": 0,
+    "traffic_volume": 0,
+    "ts": 0
+  },
+  "temp_0K": 10,
+  "rain_sup_100mm": 1,
+  "max_rain_1h": 9831.3,
+  "traffic_volume_zero": 2,
+  "describe_brut": {
+    "traffic_volume": {
+      "count": "48204",
+      "mean": "3259.8183553232097",
+      "stddev": "1986.8606704463612",
+      "min": "0",
+      "25%": "1192",
+      "50%": "3379",
+      "75%": "4933",
+      "max": "7280"
+    },
+    "temp": {
+      "count": "48204",
+      "mean": "281.2058703012135",
+      "stddev": "13.338231912676308",
+      "min": "0.0",
+      "25%": "272.16",
+      "50%": "282.45",
+      "75%": "291.8",
+      "max": "310.07"
+    },
+    "rain_1h": {
+      "count": "48204",
+      "mean": "0.33426396149697535",
+      "stddev": "44.78913303693933",
+      "min": "0.0",
+      "25%": "0.0",
+      "50%": "0.0",
+      "75%": "0.0",
+      "max": "9831.3"
+    },
+    "snow_1h": {
+      "count": "48204",
+      "mean": "2.2238818355323212E-4",
+      "stddev": "0.008167611205361601",
+      "min": "0.0",
+      "25%": "0.0",
+      "50%": "0.0",
+      "75%": "0.0",
+      "max": "0.51"
+    },
+    "clouds_all": {
+      "count": "48204",
+      "mean": "49.36223135009543",
+      "stddev": "39.01575046141368",
+      "min": "0",
+      "25%": "1",
+      "50%": "64",
+      "75%": "90",
+      "max": "100"
+    }
+  },
+  "weather_main_counts": {
+    "Clouds": 15164,
+    "Clear": 13391,
+    "Mist": 5950,
+    "Rain": 5672,
+    "Snow": 2876,
+    "Drizzle": 1821,
+    "Haze": 1360,
+    "Thunderstorm": 1034,
+    "Fog": 912,
+    "Smoke": 20,
+    "Squall": 4
+  },
+  "holiday_counts": {
+    "Thanksgiving Day": 6,
+    "Memorial Day": 5,
+    "Christmas Day": 6,
+    "State Fair": 5,
+    "New Years Day": 6,
+    "Labor Day": 7,
+    "Columbus Day": 5,
+    "Martin Luther King Jr Day": 6,
+    "Veterans Day": 5,
+    "Washingtons Birthday": 5,
+    "Independence Day": 5
+  },
+  "n_lignes_nettoyees": 40575,
+  "heures_attendues": 52551,
+  "taux_couverture": 0.7721,
+  "n_trous": 2588,
+  "plus_grandes_lacunes": [
+    {
+      "de": "2014-08-08 02:00:00",
+      "a": "2015-06-11 21:00:00",
+      "heures": 7387.0
+    },
+    {
+      "de": "2013-10-27 02:00:00",
+      "a": "2013-11-06 05:00:00",
+      "heures": 243.0
+    },
+    {
+      "de": "2015-06-14 21:00:00",
+      "a": "2015-06-19 19:00:00",
+      "heures": 118.0
+    }
+  ],
+  "n_jours_feries": 53,
+  "n_lignes_avec_tous_retards": 33367,
+  "correlation_avec_volume": {
+    "temp_c": 0.1395,
+    "rain_1h": -0.0134,
+    "snow_1h": -0.0021,
+    "clouds_all": 0.0784,
+    "hour": 0.3552,
+    "is_weekend": -0.2125,
+    "is_holiday": -0.0645,
+    "is_rush": 0.5876,
+    "hour_sin": -0.2543,
+    "hour_cos": -0.7667,
+    "lag_1h": 0.8052,
+    "lag_24h": 0.7779,
+    "lag_168h": 0.8172
+  },
+  "profil_horaire": [
+    {
+      "type_jour": "Jour ouvré",
+      "hour": 0,
+      "m": 645.8,
+      "p10": 497,
+      "p90": 794
+    },
+    {
+      "type_jour": "Week-end / férié",
+      "hour": 0,
+      "m": 1278.5,
+      "p10": 945,
+      "p90": 1648
+    },
+    {
+      "type_jour": "Week-end / férié",
+      "hour": 1,
+      "m": 795.6,
+      "p10": 585,
+      "p90": 1023
+    },
+    {
+      "type_jour": "Jour ouvré",
+      "hour": 1,
+      "m": 392.6,
+      "p10": 311,
+      "p90": 485
+    },
+    {
+      "type_jour": "Week-end / férié",
+      "hour": 2,
+      "m": 599.7,
+      "p10": 432,
+      "p90": 761
+    },
+    {
+      "type_jour": "Jour ouvré",
+      "hour": 2,
+      "m": 299.1,
+      "p10": 239,
+      "p90": 369
+    },
+    {
+      "type_jour": "Jour ouvré",
+      "hour": 3,
+      "m": 363.4,
+      "p10": 314,
+      "p90": 412
+    },
+    {
+      "type_jour": "Week-end / férié",
+      "hour": 3,
+      "m": 394.7,
+      "p10": 309,
+      "p90": 493
+    },
+    {
+      "type_jour": "Jour ouvré",
+      "hour": 4,
+      "m": 843.0,
+      "p10": 749,
+      "p90": 930
+    },
+    {
+      "type_jour": "Week-end / férié",
+      "hour": 4,
+      "m": 397.0,
+      "p10": 271,
+      "p90": 523
+    },
+    {
+      "type_jour": "Jour ouvré",
+      "hour": 5,
+      "m": 2752.3,
+      "p10": 2488,
+      "p90": 3022
+    },
+    {
+      "type_jour": "Week-end / férié",
+      "hour": 5,
+      "m": 720.8,
+      "p10": 442,
+      "p90": 931
+    },
+    {
+      "type_jour": "Jour ouvré",
+      "hour": 6,
+      "m": 5488.2,
+      "p10": 4972,
+      "p90": 5950
+    },
+    {
+      "type_jour": "Week-end / férié",
+      "hour": 6,
+      "m": 1261.0,
+      "p10": 746,
+      "p90": 1560
+    },
+    {
+      "type_jour": "Week-end / férié",
+      "hour": 7,
+      "m": 1739.4,
+      "p10": 1009,
+      "p90": 2328
+    },
+    {
+      "type_jour": "Jour ouvré",
+      "hour": 7,
+      "m": 6184.0,
+      "p10": 5478,
+      "p90": 6817
+    },
+    {
+      "type_jour": "Week-end / férié",
+      "hour": 8,
+      "m": 2407.7,
+      "p10": 1549,
+      "p90": 3379
+    },
+    {
+      "type_jour": "Jour ouvré",
+      "hour": 8,
+      "m": 5629.3,
+      "p10": 4983,
+      "p90": 6218
+    },
+    {
+      "type_jour": "Week-end / férié",
+      "hour": 9,
+      "m": 3122.8,
+      "p10": 2256,
+      "p90": 4082
+    },
+    {
+      "type_jour": "Jour ouvré",
+      "hour": 9,
+      "m": 4982.5,
+      "p10": 4462,
+      "p90": 5422
+    },
+    {
+      "type_jour": "Week-end / férié",
+      "hour": 10,
+      "m": 3668.1,
+      "p10": 2857,
+      "p90": 4476
+    },
+    {
+      "type_jour": "Jour ouvré",
+      "hour": 10,
+      "m": 4453.0,
+      "p10": 4071,
+      "p90": 4826
+    },
+    {
+      "type_jour": "Week-end / férié",
+      "hour": 11,
+      "m": 4040.6,
+      "p10": 3299,
+      "p90": 4794
+    },
+    {
+      "type_jour": "Jour ouvré",
+      "hour": 11,
+      "m": 4706.6,
+      "p10": 4255,
+      "p90": 5179
+    },
+    {
+      "type_jour": "Week-end / férié",
+      "hour": 12,
+      "m": 4347.4,
+      "p10": 3526,
+      "p90": 5136
+    },
+    {
+      "type_jour": "Jour ouvré",
+      "hour": 12,
+      "m": 4920.2,
+      "p10": 4452,
+      "p90": 5419
+    },
+    {
+      "type_jour": "Jour ouvré",
+      "hour": 13,
+      "m": 4923.3,
+      "p10": 4474,
+      "p90": 5390
+    },
+    {
+      "type_jour": "Week-end / férié",
+      "hour": 13,
+      "m": 4359.3,
+      "p10": 3562,
+      "p90": 5020
+    },
+    {
+      "type_jour": "Jour ouvré",
+      "hour": 14,
+      "m": 5229.3,
+      "p10": 4766,
+      "p90": 5705
+    },
+    {
+      "type_jour": "Week-end / férié",
+      "hour": 14,
+      "m": 4367.2,
+      "p10": 3623,
+      "p90": 5027
+    },
+    {
+      "type_jour": "Jour ouvré",
+      "hour": 15,
+      "m": 5689.7,
+      "p10": 5212,
+      "p90": 6119
+    },
+    {
+      "type_jour": "Week-end / férié",
+      "hour": 15,
+      "m": 4355.6,
+      "p10": 3704,
+      "p90": 4930
+    },
+    {
+      "type_jour": "Jour ouvré",
+      "hour": 16,
+      "m": 6325.3,
+      "p10": 5828,
+      "p90": 6788
+    },
+    {
+      "type_jour": "Week-end / férié",
+      "hour": 16,
+      "m": 4372.3,
+      "p10": 3664,
+      "p90": 4993
+    },
+    {
+      "type_jour": "Jour ouvré",
+      "hour": 17,
+      "m": 5893.8,
+      "p10": 5289,
+      "p90": 6419
+    },
+    {
+      "type_jour": "Week-end / férié",
+      "hour": 17,
+      "m": 4179.4,
+      "p10": 3366,
+      "p90": 4878
+    },
+    {
+      "type_jour": "Jour ouvré",
+      "hour": 18,
+      "m": 4525.0,
+      "p10": 4057,
+      "p90": 4989
+    },
+    {
+      "type_jour": "Week-end / férié",
+      "hour": 18,
+      "m": 3824.9,
+      "p10": 3076,
+      "p90": 4511
+    },
+    {
+      "type_jour": "Jour ouvré",
+      "hour": 19,
+      "m": 3348.8,
+      "p10": 2897,
+      "p90": 3790
+    },
+    {
+      "type_jour": "Week-end / férié",
+      "hour": 19,
+      "m": 3227.7,
+      "p10": 2596,
+      "p90": 3795
+    },
+    {
+      "type_jour": "Jour ouvré",
+      "hour": 20,
+      "m": 2891.1,
+      "p10": 2452,
+      "p90": 3312
+    },
+    {
+      "type_jour": "Week-end / férié",
+      "hour": 20,
+      "m": 2822.8,
+      "p10": 2222,
+      "p90": 3362
+    },
+    {
+      "type_jour": "Jour ouvré",
+      "hour": 21,
+      "m": 2719.7,
+      "p10": 2139,
+      "p90": 3299
+    },
+    {
+      "type_jour": "Week-end / férié",
+      "hour": 21,
+      "m": 2654.5,
+      "p10": 1950,
+      "p90": 3350
+    },
+    {
+      "type_jour": "Week-end / férié",
+      "hour": 22,
+      "m": 2353.7,
+      "p10": 1437,
+      "p90": 3360
+    },
+    {
+      "type_jour": "Jour ouvré",
+      "hour": 22,
+      "m": 2164.7,
+      "p10": 1503,
+      "p90": 3020
+    },
+    {
+      "type_jour": "Week-end / férié",
+      "hour": 23,
+      "m": 1665.3,
+      "p10": 929,
+      "p90": 2511
+    },
+    {
+      "type_jour": "Jour ouvré",
+      "hour": 23,
+      "m": 1410.7,
+      "p10": 958,
+      "p90": 2114
+    }
+  ],
+  "n_jours_complets": 1539,
+  "volume_par_meteo_jours_ouvres": [
+    {
+      "weather_main": "Snow",
+      "m": 4774.0,
+      "n": 1145
+    },
+    {
+      "weather_main": "Thunderstorm",
+      "m": 5086.7,
+      "n": 364
+    },
+    {
+      "weather_main": "Haze",
+      "m": 5094.0,
+      "n": 299
+    },
+    {
+      "weather_main": "Rain",
+      "m": 5164.0,
+      "n": 1824
+    },
+    {
+      "weather_main": "Clouds",
+      "m": 5177.6,
+      "n": 6779
+    },
+    {
+      "weather_main": "Clear",
+      "m": 5183.8,
+      "n": 4545
+    },
+    {
+      "weather_main": "Drizzle",
+      "m": 5306.5,
+      "n": 219
+    },
+    {
+      "weather_main": "Mist",
+      "m": 5431.8,
+      "n": 850
+    },
+    {
+      "weather_main": "Fog",
+      "m": 5757.9,
+      "n": 64
+    }
+  ],
+  "volume_moyen_ferie_vs_ouvre": [
+    {
+      "is_holiday": 1,
+      "m": 2558.7
+    },
+    {
+      "is_holiday": 0,
+      "m": 3600.7
+    }
+  ]
+}

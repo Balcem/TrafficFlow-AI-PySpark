@@ -1,0 +1,11 @@
+v1
+{"path":"file:///C:/Users/Admin/Documents/projet_trafic/stream/input/traffic_20171001_0000.csv","timestamp":1797410513672,"batchId":0}
+{"path":"file:///C:/Users/Admin/Documents/projet_trafic/stream/input/traffic_20171002_0000.csv","timestamp":1797410515677,"batchId":1}
+{"path":"file:///C:/Users/Admin/Documents/projet_trafic/stream/input/traffic_20171003_0000.csv","timestamp":1797410517681,"batchId":2}
+{"path":"file:///C:/Users/Admin/Documents/projet_trafic/stream/input/traffic_20171004_0000.csv","timestamp":1797410519686,"batchId":3}
+{"path":"file:///C:/Users/Admin/Documents/projet_trafic/stream/input/traffic_20171005_0000.csv","timestamp":1797410521691,"batchId":4}
+{"path":"file:///C:/Users/Admin/Documents/projet_trafic/stream/input/traffic_20171006_0000.csv","timestamp":1797410523698,"batchId":5}
+{"path":"file:///C:/Users/Admin/Documents/projet_trafic/stream/input/traffic_20171007_0000.csv","timestamp":1797410525703,"batchId":6}
+{"path":"file:///C:/Users/Admin/Documents/projet_trafic/stream/input/traffic_20171008_0000.csv","timestamp":1797410527707,"batchId":7}
+{"path":"file:///C:/Users/Admin/Documents/projet_trafic/stream/input/traffic_20171009_0000.csv","timestamp":1797410529725,"batchId":8}
+{"path":"file:///C:/Users/Admin/Documents/projet_trafic/stream/input/traffic_20171010_0000.csv","timestamp":1797410531729,"batchId":9}

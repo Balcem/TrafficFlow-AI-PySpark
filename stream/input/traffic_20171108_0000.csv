@@ -1,0 +1,24 @@
+holiday,temp,rain_1h,snow_1h,clouds_all,weather_main,weather_description,date_time,traffic_volume
+,271.29,0.0,0.0,90,Clouds,overcast clouds,2017-11-08 00:00:00,548
+,271.51,0.0,0.0,1,Clear,sky is clear,2017-11-08 01:00:00,329
+,271.08,0.0,0.0,1,Clear,sky is clear,2017-11-08 03:00:00,373
+,270.72,0.0,0.0,75,Clouds,broken clouds,2017-11-08 04:00:00,898
+,270.35,0.0,0.0,1,Clear,sky is clear,2017-11-08 05:00:00,2985
+,270.21,0.0,0.0,1,Clear,sky is clear,2017-11-08 06:00:00,6126
+,270.22,0.0,0.0,40,Clouds,scattered clouds,2017-11-08 07:00:00,6513
+,270.15,0.0,0.0,1,Clear,sky is clear,2017-11-08 08:00:00,5926
+,271.34,0.0,0.0,1,Clear,sky is clear,2017-11-08 09:00:00,5670
+,272.58,0.0,0.0,90,Clouds,overcast clouds,2017-11-08 10:00:00,4195
+,273.34,0.0,0.0,20,Clouds,few clouds,2017-11-08 11:00:00,4553
+,274.22,0.0,0.0,1,Clear,sky is clear,2017-11-08 12:00:00,4585
+,275.72,0.0,0.0,1,Clear,sky is clear,2017-11-08 13:00:00,4833
+,277.01,0.0,0.0,40,Clouds,scattered clouds,2017-11-08 14:00:00,5049
+,277.55,0.0,0.0,1,Clear,sky is clear,2017-11-08 15:00:00,5651
+,277.55,0.0,0.0,1,Clear,sky is clear,2017-11-08 16:00:00,6832
+,276.89,0.0,0.0,1,Clear,sky is clear,2017-11-08 17:00:00,6090
+,275.48,0.0,0.0,1,Clear,sky is clear,2017-11-08 18:00:00,4650
+,274.69,0.0,0.0,40,Clouds,scattered clouds,2017-11-08 19:00:00,3292
+,274.36,0.0,0.0,90,Clouds,overcast clouds,2017-11-08 20:00:00,2885
+,274.61,0.0,0.0,90,Clouds,overcast clouds,2017-11-08 21:00:00,2445
+,274.28,0.0,0.0,75,Clouds,broken clouds,2017-11-08 22:00:00,1728
+,273.01,0.0,0.0,90,Snow,light snow,2017-11-08 23:00:00,1094

@@ -1,0 +1,25 @@
+holiday,temp,rain_1h,snow_1h,clouds_all,weather_main,weather_description,date_time,traffic_volume
+Thanksgiving Day,271.94,0.0,0.0,1,Clear,sky is clear,2017-11-23 00:00:00,1324
+,270.94,0.0,0.0,1,Clear,sky is clear,2017-11-23 01:00:00,601
+,269.42,0.0,0.0,1,Clear,sky is clear,2017-11-23 02:00:00,416
+,268.82,0.0,0.0,40,Clouds,scattered clouds,2017-11-23 03:00:00,320
+,268.15,0.0,0.0,1,Clear,sky is clear,2017-11-23 04:00:00,266
+,268.02,0.0,0.0,1,Clear,sky is clear,2017-11-23 05:00:00,423
+,267.55,0.0,0.0,1,Clear,sky is clear,2017-11-23 06:00:00,834
+,267.37,0.0,0.0,5,Clear,sky is clear,2017-11-23 07:00:00,991
+,266.75,0.0,0.0,5,Clear,sky is clear,2017-11-23 08:00:00,1267
+,268.86,0.0,0.0,5,Clear,sky is clear,2017-11-23 09:00:00,2227
+,271.93,0.0,0.0,5,Clear,sky is clear,2017-11-23 10:00:00,2817
+,274.08,0.0,0.0,5,Clear,sky is clear,2017-11-23 11:00:00,3347
+,276.01,0.0,0.0,5,Clear,sky is clear,2017-11-23 12:00:00,3169
+,277.81,0.0,0.0,5,Clear,sky is clear,2017-11-23 13:00:00,3049
+,279.08,0.0,0.0,5,Clear,sky is clear,2017-11-23 14:00:00,2935
+,279.95,0.0,0.0,1,Clear,sky is clear,2017-11-23 15:00:00,3278
+,280.01,0.0,0.0,40,Clouds,scattered clouds,2017-11-23 16:00:00,3212
+,279.08,0.0,0.0,75,Clouds,broken clouds,2017-11-23 17:00:00,3340
+,277.48,0.0,0.0,40,Drizzle,light intensity drizzle,2017-11-23 18:00:00,3267
+,277.56,0.0,0.0,40,Clouds,scattered clouds,2017-11-23 19:00:00,3194
+,277.61,0.0,0.0,40,Clouds,scattered clouds,2017-11-23 20:00:00,2989
+,277.75,0.0,0.0,20,Clouds,few clouds,2017-11-23 21:00:00,2730
+,278.15,0.0,0.0,1,Clear,sky is clear,2017-11-23 22:00:00,1962
+,279.42,0.0,0.0,1,Clear,sky is clear,2017-11-23 23:00:00,1313

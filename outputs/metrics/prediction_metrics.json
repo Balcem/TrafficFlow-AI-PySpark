@@ -1,0 +1,503 @@
+{
+  "decoupage": {
+    "train": 24738,
+    "test": 8629,
+    "train_periode": [
+      "2012-10-09 10:00:00",
+      "2017-10-01 00:00:00"
+    ],
+    "test_periode": [
+      "2017-10-01 01:00:00",
+      "2018-10-01 00:00:00"
+    ],
+    "lignes_ecartees_sans_retards": 7208
+  },
+  "bases_naives": {
+    "Profil moyen (jour, heure, férié)": {
+      "rmse": 434.9637,
+      "mae": 259.3454,
+      "r2": 0.9513,
+      "mape_pct_vol>500": 10.15
+    },
+    "Persistance semaine précédente (h-168)": {
+      "rmse": 660.1509,
+      "mae": 344.7235,
+      "r2": 0.8877,
+      "mape_pct_vol>500": 13.49
+    },
+    "Persistance heure précédente (h-1)": {
+      "rmse": 816.7256,
+      "mae": 589.6469,
+      "r2": 0.8282,
+      "mape_pct_vol>500": 25.22
+    }
+  },
+  "scenario_A": {
+    "variables": [
+      "temp_c",
+      "rain_1h",
+      "snow_1h",
+      "clouds_all",
+      "hour",
+      "dayofweek",
+      "month",
+      "is_weekend",
+      "is_holiday",
+      "is_rush",
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "weather_main"
+    ],
+    "recherche": [
+      {
+        "modele": "LinearRegression",
+        "params": {
+          "regParam": 0.1,
+          "elasticNetParam": 0.0
+        },
+        "validation": {
+          "rmse": 701.355,
+          "mae": 547.8559,
+          "r2": 0.8738,
+          "mape_pct_vol>500": 21.86
+        },
+        "duree_s": 3.0
+      },
+      {
+        "modele": "RandomForest",
+        "params": {
+          "maxDepth": 8,
+          "numTrees": 60,
+          "subsamplingRate": 0.8
+        },
+        "validation": {
+          "rmse": 356.8051,
+          "mae": 240.4306,
+          "r2": 0.9673,
+          "mape_pct_vol>500": 8.65
+        },
+        "duree_s": 6.3
+      },
+      {
+        "modele": "RandomForest",
+        "params": {
+          "maxDepth": 12,
+          "numTrees": 60,
+          "subsamplingRate": 0.8
+        },
+        "validation": {
+          "rmse": 326.1715,
+          "mae": 213.6328,
+          "r2": 0.9727,
+          "mape_pct_vol>500": 7.6
+        },
+        "duree_s": 17.9
+      },
+      {
+        "modele": "GBT",
+        "params": {
+          "maxDepth": 5,
+          "maxIter": 80,
+          "stepSize": 0.1
+        },
+        "validation": {
+          "rmse": 331.4362,
+          "mae": 220.9462,
+          "r2": 0.9718,
+          "mape_pct_vol>500": 7.87
+        },
+        "duree_s": 21.6
+      },
+      {
+        "modele": "GBT",
+        "params": {
+          "maxDepth": 8,
+          "maxIter": 80,
+          "stepSize": 0.1
+        },
+        "validation": {
+          "rmse": 361.6704,
+          "mae": 240.2281,
+          "r2": 0.9664,
+          "mape_pct_vol>500": 8.65
+        },
+        "duree_s": 41.4
+      }
+    ],
+    "final": {
+      "LinearRegression": {
+        "params": {
+          "regParam": 0.1,
+          "elasticNetParam": 0.0
+        },
+        "test": {
+          "rmse": 717.5187,
+          "mae": 552.0479,
+          "r2": 0.8674,
+          "mape_pct_vol>500": 23.16
+        },
+        "duree_entrainement_s": 1.4
+      },
+      "RandomForest": {
+        "params": {
+          "maxDepth": 12,
+          "numTrees": 60,
+          "subsamplingRate": 0.8
+        },
+        "test": {
+          "rmse": 404.0296,
+          "mae": 244.8634,
+          "r2": 0.9579,
+          "mape_pct_vol>500": 9.59
+        },
+        "duree_entrainement_s": 17.3
+      },
+      "GBT": {
+        "params": {
+          "maxDepth": 5,
+          "maxIter": 80,
+          "stepSize": 0.1
+        },
+        "test": {
+          "rmse": 399.1228,
+          "mae": 245.9801,
+          "r2": 0.959,
+          "mape_pct_vol>500": 9.61
+        },
+        "duree_entrainement_s": 26.7
+      }
+    },
+    "meilleur": "GBT",
+    "importance": {
+      "hour_cos": 0.4993,
+      "hour": 0.1837,
+      "is_rush": 0.075,
+      "dayofweek": 0.0551,
+      "hour_sin": 0.0509,
+      "is_holiday": 0.028,
+      "is_weekend": 0.0262,
+      "temp_c": 0.0205,
+      "month_sin": 0.02,
+      "month_cos": 0.0154,
+      "weather_main (toutes catégories)": 0.0079,
+      "month": 0.0067,
+      "clouds_all": 0.0061,
+      "rain_1h": 0.0045,
+      "snow_1h": 0.0007
+    }
+  },
+  "scenario_B": {
+    "variables": [
+      "temp_c",
+      "rain_1h",
+      "snow_1h",
+      "clouds_all",
+      "hour",
+      "dayofweek",
+      "month",
+      "is_weekend",
+      "is_holiday",
+      "is_rush",
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "lag_1h",
+      "lag_24h",
+      "lag_168h",
+      "roll3_mean",
+      "delta_1h",
+      "weather_main"
+    ],
+    "recherche": [
+      {
+        "modele": "LinearRegression",
+        "params": {
+          "regParam": 0.1,
+          "elasticNetParam": 0.0
+        },
+        "validation": {
+          "rmse": 373.4499,
+          "mae": 266.4953,
+          "r2": 0.9642,
+          "mape_pct_vol>500": 10.19
+        },
+        "duree_s": 2.0
+      },
+      {
+        "modele": "RandomForest",
+        "params": {
+          "maxDepth": 8,
+          "numTrees": 60,
+          "subsamplingRate": 0.8
+        },
+        "validation": {
+          "rmse": 249.9123,
+          "mae": 167.8294,
+          "r2": 0.984,
+          "mape_pct_vol>500": 6.27
+        },
+        "duree_s": 6.6
+      },
+      {
+        "modele": "RandomForest",
+        "params": {
+          "maxDepth": 12,
+          "numTrees": 60,
+          "subsamplingRate": 0.8
+        },
+        "validation": {
+          "rmse": 230.3779,
+          "mae": 149.913,
+          "r2": 0.9864,
+          "mape_pct_vol>500": 5.66
+        },
+        "duree_s": 22.2
+      },
+      {
+        "modele": "GBT",
+        "params": {
+          "maxDepth": 5,
+          "maxIter": 80,
+          "stepSize": 0.1
+        },
+        "validation": {
+          "rmse": 262.7707,
+          "mae": 167.4083,
+          "r2": 0.9823,
+          "mape_pct_vol>500": 6.47
+        },
+        "duree_s": 22.9
+      },
+      {
+        "modele": "GBT",
+        "params": {
+          "maxDepth": 8,
+          "maxIter": 80,
+          "stepSize": 0.1
+        },
+        "validation": {
+          "rmse": 260.4759,
+          "mae": 164.226,
+          "r2": 0.9826,
+          "mape_pct_vol>500": 6.26
+        },
+        "duree_s": 51.3
+      }
+    ],
+    "final": {
+      "LinearRegression": {
+        "params": {
+          "regParam": 0.1,
+          "elasticNetParam": 0.0
+        },
+        "test": {
+          "rmse": 400.8797,
+          "mae": 281.3082,
+          "r2": 0.9586,
+          "mape_pct_vol>500": 11.18
+        },
+        "duree_entrainement_s": 1.2
+      },
+      "RandomForest": {
+        "params": {
+          "maxDepth": 12,
+          "numTrees": 60,
+          "subsamplingRate": 0.8
+        },
+        "test": {
+          "rmse": 234.9862,
+          "mae": 151.8987,
+          "r2": 0.9858,
+          "mape_pct_vol>500": 5.88
+        },
+        "duree_entrainement_s": 18.9
+      },
+      "GBT": {
+        "params": {
+          "maxDepth": 8,
+          "maxIter": 80,
+          "stepSize": 0.1
+        },
+        "test": {
+          "rmse": 257.573,
+          "mae": 163.5119,
+          "r2": 0.9829,
+          "mape_pct_vol>500": 6.27
+        },
+        "duree_entrainement_s": 41.5
+      }
+    },
+    "meilleur": "RandomForest",
+    "importance": {
+      "lag_1h": 0.2911,
+      "lag_168h": 0.2239,
+      "hour_cos": 0.1537,
+      "lag_24h": 0.1478,
+      "hour": 0.0522,
+      "is_rush": 0.0465,
+      "roll3_mean": 0.0389,
+      "delta_1h": 0.02,
+      "hour_sin": 0.0135,
+      "is_weekend": 0.0047,
+      "dayofweek": 0.0021,
+      "temp_c": 0.0015,
+      "month_cos": 0.0009,
+      "month": 0.0007,
+      "weather_main (toutes catégories)": 0.0007,
+      "is_holiday": 0.0006,
+      "month_sin": 0.0006,
+      "clouds_all": 0.0005,
+      "rain_1h": 0.0001,
+      "snow_1h": 0.0
+    }
+  },
+  "mae_par_heure": [
+    {
+      "hour": 0,
+      "mae_A": 117.2,
+      "mae_B": 87.6,
+      "mae_profil": 111.6
+    },
+    {
+      "hour": 1,
+      "mae_A": 74.6,
+      "mae_B": 49.2,
+      "mae_profil": 69.9
+    },
+    {
+      "hour": 2,
+      "mae_A": 59.9,
+      "mae_B": 34.5,
+      "mae_profil": 50.6
+    },
+    {
+      "hour": 3,
+      "mae_A": 53.7,
+      "mae_B": 27.6,
+      "mae_profil": 31.2
+    },
+    {
+      "hour": 4,
+      "mae_A": 64.1,
+      "mae_B": 49.4,
+      "mae_profil": 62.8
+    },
+    {
+      "hour": 5,
+      "mae_A": 204.6,
+      "mae_B": 108.0,
+      "mae_profil": 195.3
+    },
+    {
+      "hour": 6,
+      "mae_A": 271.0,
+      "mae_B": 162.5,
+      "mae_profil": 310.1
+    },
+    {
+      "hour": 7,
+      "mae_A": 359.9,
+      "mae_B": 227.0,
+      "mae_profil": 393.0
+    },
+    {
+      "hour": 8,
+      "mae_A": 346.9,
+      "mae_B": 205.8,
+      "mae_profil": 400.1
+    },
+    {
+      "hour": 9,
+      "mae_A": 344.8,
+      "mae_B": 177.7,
+      "mae_profil": 342.7
+    },
+    {
+      "hour": 10,
+      "mae_A": 247.0,
+      "mae_B": 150.1,
+      "mae_profil": 269.0
+    },
+    {
+      "hour": 11,
+      "mae_A": 249.3,
+      "mae_B": 127.1,
+      "mae_profil": 267.8
+    },
+    {
+      "hour": 12,
+      "mae_A": 261.6,
+      "mae_B": 131.0,
+      "mae_profil": 264.1
+    },
+    {
+      "hour": 13,
+      "mae_A": 254.1,
+      "mae_B": 141.3,
+      "mae_profil": 263.2
+    },
+    {
+      "hour": 14,
+      "mae_A": 254.1,
+      "mae_B": 135.1,
+      "mae_profil": 270.7
+    },
+    {
+      "hour": 15,
+      "mae_A": 299.5,
+      "mae_B": 178.9,
+      "mae_profil": 323.1
+    },
+    {
+      "hour": 16,
+      "mae_A": 395.2,
+      "mae_B": 236.1,
+      "mae_profil": 431.8
+    },
+    {
+      "hour": 17,
+      "mae_A": 358.1,
+      "mae_B": 205.6,
+      "mae_profil": 393.6
+    },
+    {
+      "hour": 18,
+      "mae_A": 300.6,
+      "mae_B": 186.7,
+      "mae_profil": 317.6
+    },
+    {
+      "hour": 19,
+      "mae_A": 239.9,
+      "mae_B": 152.6,
+      "mae_profil": 267.8
+    },
+    {
+      "hour": 20,
+      "mae_A": 216.9,
+      "mae_B": 137.0,
+      "mae_profil": 255.7
+    },
+    {
+      "hour": 21,
+      "mae_A": 275.6,
+      "mae_B": 224.3,
+      "mae_profil": 280.9
+    },
+    {
+      "hour": 22,
+      "mae_A": 354.1,
+      "mae_B": 249.9,
+      "mae_profil": 341.1
+    },
+    {
+      "hour": 23,
+      "mae_A": 266.7,
+      "mae_B": 237.9,
+      "mae_profil": 271.6
+    }
+  ]
+}

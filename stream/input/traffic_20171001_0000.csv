@@ -1,0 +1,28 @@
+holiday,temp,rain_1h,snow_1h,clouds_all,weather_main,weather_description,date_time,traffic_volume
+,288.93,0.0,0.0,75,Clouds,broken clouds,2017-10-01 00:00:00,1447
+,288.55,0.0,0.0,75,Clouds,broken clouds,2017-10-01 01:00:00,894
+,288.44,0.0,0.0,90,Rain,light rain,2017-10-01 02:00:00,617
+,288.29,0.0,0.0,40,Rain,light rain,2017-10-01 03:00:00,426
+,288.29,0.0,0.0,40,Drizzle,light intensity drizzle,2017-10-01 03:00:00,426
+,287.65,0.0,0.0,75,Rain,moderate rain,2017-10-01 04:00:00,356
+,286.36,0.0,0.0,90,Rain,moderate rain,2017-10-01 05:00:00,765
+,286.01,0.0,0.0,90,Rain,light rain,2017-10-01 06:00:00,1654
+,286.08,0.0,0.0,75,Rain,proximity shower rain,2017-10-01 07:00:00,1838
+,286.08,0.0,0.0,75,Drizzle,light intensity drizzle,2017-10-01 07:00:00,1838
+,286.37,0.0,0.0,90,Rain,light rain,2017-10-01 08:00:00,2403
+,286.51,0.0,0.0,90,Rain,proximity shower rain,2017-10-01 09:00:00,4429
+,287.34,0.0,0.0,90,Rain,proximity shower rain,2017-10-01 10:00:00,5265
+,288.08,0.0,0.0,90,Rain,moderate rain,2017-10-01 11:00:00,4748
+,288.55,0.0,0.0,90,Rain,moderate rain,2017-10-01 12:00:00,4906
+,287.59,0.0,0.0,90,Rain,moderate rain,2017-10-01 13:00:00,5108
+,287.59,0.0,0.0,90,Drizzle,drizzle,2017-10-01 13:00:00,5108
+,287.51,0.0,0.0,75,Rain,moderate rain,2017-10-01 14:00:00,4921
+,287.75,0.0,0.0,90,Rain,moderate rain,2017-10-01 15:00:00,4377
+,289.29,0.0,0.0,75,Clouds,broken clouds,2017-10-01 16:00:00,4385
+,290.08,0.0,0.0,90,Rain,light rain,2017-10-01 17:00:00,4110
+,290.01,0.0,0.0,90,Rain,moderate rain,2017-10-01 18:00:00,3680
+,289.79,0.0,0.0,90,Rain,light rain,2017-10-01 19:00:00,3060
+,289.29,0.0,0.0,90,Rain,moderate rain,2017-10-01 20:00:00,2693
+,289.15,0.0,0.0,90,Rain,light rain,2017-10-01 21:00:00,2003
+,289.08,0.0,0.0,90,Rain,light rain,2017-10-01 22:00:00,1686
+,289.22,0.0,0.0,75,Thunderstorm,proximity thunderstorm,2017-10-01 23:00:00,1349
